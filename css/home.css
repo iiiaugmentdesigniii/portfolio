@@ -400,13 +400,31 @@
 }
 
 .home-page .work-card a {
-  color: #ffffff;
-  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+
+  color: #8ec5ff;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.5;
+
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 2px;
+
+  min-height: 44px;
+  margin-bottom: 16px;
 }
 
-.home-page .work-card a:hover,
-.home-page .work-card a:focus {
-  text-decoration: underline;
+.home-page .work-card a:hover {
+  color: #ffffff;
+  text-decoration-thickness: 3px;
+}
+
+.home-page .work-card a:focus-visible {
+  outline: 3px solid #8ec5ff;
+  outline-offset: 4px;
+  border-radius: 2px;
 }
 
 
