@@ -56,11 +56,11 @@ const header = `
     Photo
   </a>
 
-  <a class="nav-link" href="/#about">
+  <a class="nav-link" href="/about">
     About
   </a>
 
-  <a class="nav-contact" href="/#contact">
+  <a class="nav-contact" href="/contact">
     Contact
   </a>
 
